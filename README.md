@@ -21,4 +21,4 @@
 - 🎯 **Open to:** Data Engineer / Data Analyst / AI-enabled Data roles in banking, consulting or fintech, based in Geneva 🇨🇭
 
 ### Contacto
-![Website](https://img.shields.io/website?url=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fbrigittetorresherrera%2F&up_message=hola&label=Linkedin&color=blue)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Brigitte_Torres-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/brigittetorresherrera/)
